@@ -1,0 +1,4 @@
+messaging\Message.class
+messaging\Main.class
+messaging\MessageStorage.class
+messaging\messagingapp\MessagingApp.class
