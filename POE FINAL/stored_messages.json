@@ -1,0 +1,14 @@
+[
+  {
+    "messageID": "2",
+    "recipient": "+27838884567",
+    "message": "Where are you? You are late! I have asked you to be on time.",
+    "hash": "67B32CA1"
+  },
+  {
+    "messageID": "5",
+    "recipient": "+27838884567",
+    "message": "Ok, I am leaving without you.",
+    "hash": "F9DB9EA5"
+  }
+]
